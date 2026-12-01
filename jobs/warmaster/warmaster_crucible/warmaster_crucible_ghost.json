@@ -12,7 +12,7 @@
       "model_variants": {
          "default": {
             "models": [
-               "/stonehearth_ace/jobs/blacksmith/blacksmith_crucible/blacksmith_crucible.qb"
+               "/moon_clan/jobs/warmaster/warmaster_crucible/warmaster_crucible.qb"
             ]
          }
       }
@@ -22,7 +22,7 @@
       "stonehearth:catalog": {
          "display_name": "i18n(moon_clan:entities.warmaster.warmaster_crucible.warmaster_crucible.display_name)",
          "description": "i18n(moon_clan:entities.warmaster.warmaster_crucible.warmaster_crucible.description)",
-         "icon": "/stonehearth_ace/jobs/blacksmith/blacksmith_crucible.png",
+         "icon": "/moon_clan/jobs/warmaster/warmaster_crucible/warmaster_crucible.png",
          "category": "workshops",
          "material_tags":["stockpile_tool"]
       }

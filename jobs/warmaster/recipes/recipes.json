@@ -12,12 +12,6 @@
                 },
                 "warmaster_fuel_oven": {
                      "recipe": "file(workbench/warmaster_fuel_oven_recipe.json)"
-                },
-                "worker_tools_iron": {
-                    "recipe": "file(improvements/worker_tools_iron_recipe.json)"
-                },
-                "worker_tools_steel": {
-                    "recipe": "file(improvements/worker_tools_steel_recipe.json)"
                 }
             }
         },
@@ -54,18 +48,6 @@
             "recipes": {
                 "lump_of_coal": {
                     "recipe": "file(refinement/lump_of_coal_recipe.json)"
-                },
-                "coke": {
-                    "recipe": "file(refinement/coke_recipe.json)"
-                },
-                "bulk_coke": {
-                    "recipe": "file(refinement/bulk_coke_recipe.json)"
-                },
-                "charcoal": {
-                    "recipe": "file(refinement/charcoal_recipe.json)"
-                },
-                "bulk_charcoal": {
-                    "recipe": "file(refinement/bulk_charcoal_recipe.json)"
                 },
                 "gold_flakes": {
                     "recipe": "file(refinement/gold_flakes_recipe.json)"
@@ -195,30 +177,6 @@
                 },
                 "war_vault": {
                     "recipe": "file(containers/war_vault_recipe.json)"
-                },
-                "copper_ingot_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/copper_ingot_pile_recipe.json"
-                },
-                "tin_ingot_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/tin_ingot_pile_recipe.json"
-                },
-                "bronze_ingot_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/bronze_ingot_pile_recipe.json"
-                },
-                "iron_ingot_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/iron_ingot_pile_recipe.json"
-                },
-                "silver_ingot_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/silver_ingot_pile_recipe.json"
-                },
-                "steel_ingot_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/steel_ingot_pile_recipe.json"
-                },
-                "gold_ingot_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/gold_ingot_pile_recipe.json"
-                },
-                "hunk_of_hard_coal_pile": {
-                    "recipe": "/stonehearth_ace/jobs/blacksmith/recipes/hunk_of_hard_coal_pile_recipe.json"
                 }
             }
         },
