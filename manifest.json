@@ -240,8 +240,6 @@
 		"stonehearth/data/rigs/entities/humans/animations/male/combat_1h_thrust.json" : "moon_clan/data/moon_clan/animations/combat_1h_thrust.json",
 		"stonehearth/data/rigs/entities/humans/effects/combat_1h_thrust.json" : "moon_clan/data/moon_clan/effects/combat_1h_thrust.json",
 		
-		"moon_clan/ace/mixins/workbench_fuel/workbench_fuel_warmaster.json" : "stonehearth_ace/moon_clan/mixins/workbench_forge_warmaster.json",
-
 		"stonehearth_ace/moon_clan/jobs/warmaster/recipes/ace_recipes.json" : "moon_clan/jobs/warmaster/recipes/ace_recipes.json"
 	},
 	"components": {},
