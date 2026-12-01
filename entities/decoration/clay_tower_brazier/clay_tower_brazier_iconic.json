@@ -3,12 +3,12 @@
    "type": "entity",
    "components": {
       "render_info": {
-         "scale": 0.03
+         "scale": 0.1
       },
       "model_variants": {
          "default": {
             "models": [
-               "file(clay_tower_brazier.qb)"
+               "file(clay_tower_brazier_iconic.qb)"
             ]
          }
       }

@@ -4,7 +4,7 @@
 	"work_units": 3,
 	"recipe_name": "i18n(moon_clan:entities.weapons.bone_axe.bone_axe.display_name)",
 	"description": "i18n(moon_clan:entities.weapons.bone_axe.bone_axe.description)",
-	"flavor": "An interesting shape for a weapon",
+	"flavor": "i18n(moon_clan:entities.weapons.bone_axe.bone_axe.flavor)",
 	"portrait": "/moon_clan/entities/weapons/bone_axe/bone_axe.png",
 	"workshop": "moon_clan:warmaster:workbench",
 	"level_requirement": 1,

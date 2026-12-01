@@ -11,11 +11,15 @@
 	"ingredients": [
 		{
 			"uri": "swamp_goblins:resources:firefly_essense",
-			"count": 2
+			"count": 1
 		},
 		{
-			"material": "stone resource",
-			"count": 2
+			"material": "strong_bone resource",
+            "count": 1
+		},
+		{
+			"material": "bone resource",
+            "count": 1
 		},
 		{
 			"material": "fiber resource",

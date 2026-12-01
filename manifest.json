@@ -79,6 +79,9 @@
 		"containers:war_vault" : "file(entities/containers/war_vault)",
 
 		"construction:double_barricade_gate" : "file(entities/construction/double_barricade_gate/double_barricade_gate.json)",
+		"construction:iron_portcullis" : "file(entities/construction/iron_portcullis/iron_portcullis.json)",
+		"construction:wooden_portcullis" : "file(entities/construction/wooden_portcullis/wooden_portcullis.json)",
+		"construction:stronghold_double_door" : "file(entities/construction/stronghold_double_door/stronghold_double_door.json)",
 
 		"commands:dismantle" : "file(data/commands/dismantle/dismantle.json)",
 		
@@ -90,6 +93,7 @@
 		"decoration:clay_skull_brazier" : "file(entities/decoration/clay_skull_brazier)",
 		"decoration:clay_torch" : "file(entities/decoration/clay_torch)",
 		"decoration:clay_tower_brazier": "file(entities/decoration/clay_tower_brazier)",
+		"decoration:canopy": "file(entities/decoration/canopy)",
 		"decoration:exquisite_rug": "file(entities/decoration/exquisite_rug)",
 		"decoration:fine_rug" : "file(entities/decoration/fine_rug)",
 		"decoration:hearth_guard_armor_stand" : "file(entities/decoration/hearth_guard_armor_stand)",
@@ -145,6 +149,7 @@
 		"weapons:iron_spear" : "file(entities/weapons/iron_spear/iron_spear.json)",
 		"weapons:iron_sword" : "file(entities/weapons/iron_sword/iron_sword.json)",
 		"weapons:steel_sword" : "file(entities/weapons/steel_sword/steel_sword.json)",
+		"weapons:steel_beast_tamer_claw" : "file(entities/weapons/steel_beast_tamer_claw/steel_beast_tamer_claw.json)",
 		"weapons:war_fork" : "file(entities/weapons/war_fork/war_fork.json)",
 		"weapons:hearth_guard_bardiche" : "file(entities/weapons/hearth_guard_bardiche/hearth_guard_bardiche.json)"
 	},

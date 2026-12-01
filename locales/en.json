@@ -539,7 +539,8 @@
 			"bone_axe": {
 				"bone_axe": {
 					"display_name": "Bone Axe",
-					"description": "One handed bone axe."
+					"description": "One handed bone axe.",
+					"flavor": "An interesting shape for a weapon"
 				}
 			},
 			"bone_sword": {
@@ -625,6 +626,12 @@
 				"steel_sword": {
 					"display_name": "Hearth Guard Sword",
 					"description": "One handed sword made of steel."
+				}
+			},
+			"steel_beast_tamer_claw": {
+				"steel_beast_tamer_claw": {
+					"display_name": "Steel Beast Tamer Claws",
+					"description": "Steel claws for the beast tamer."
 				}
 			}
 		},
