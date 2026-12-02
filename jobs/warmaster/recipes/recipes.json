@@ -191,13 +191,13 @@
                     "recipe": "file(warfare/essence_core_recipe.json)"
                 },
                 "iron_portcullis": {
-                    "recipe": "file(warfare/iron_portcullis_recipe.json)"
+                    "recipe": "file(construction/iron_portcullis_recipe.json)"
                 },
                 "stronghold_double_door": {
-                    "recipe": "file(warfare/stronghold_double_door_recipe.json)"
+                    "recipe": "file(construction/stronghold_double_door_recipe.json)"
                 },
                 "wooden_portcullis": {
-                    "recipe": "file(warfare/wooden_portcullis_recipe.json)"
+                    "recipe": "file(construction/wooden_portcullis_recipe.json)"
                 }
             }
         },

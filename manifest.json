@@ -132,9 +132,6 @@
 		"warfare:alligator_small_guardian" : "file(entities/warfare/alligator_small_guardian/alligator_small_guardian.json)",
 		"warfare:alligator_small_guardian_weapon" : "file(entities/warfare/alligator_small_guardian/alligator_small_guardian_weapon.json)",
 		"warfare:essence_core" : "file(entities/warfare/essence_core/essence_core.json)",
-		"warfare:iron_portcullis" : "file(entities/warfare/iron_portcullis/iron_portcullis.json)",
-		"warfare:wooden_portcullis" : "file(entities/warfare/wooden_portcullis/wooden_portcullis.json)",
-		"warfare:stronghold_double_door" : "file(entities/warfare/stronghold_double_door/stronghold_double_door.json)",
 		
 		"weapons:bone_axe" : "file(entities/weapons/bone_axe/bone_axe.json)",
 		"weapons:bronze_beast_tamer_claw" : "file(entities/weapons/bronze_beast_tamer_claw/bronze_beast_tamer_claw.json)",
