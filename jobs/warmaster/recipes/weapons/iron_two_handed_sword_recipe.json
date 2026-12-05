@@ -1,0 +1,26 @@
+{
+	"type": "recipe",
+	"effort": 30,
+	"work_units": 3,
+	"recipe_name": "i18n(moon_clan:entities.weapons.iron_two_handed_sword.display_name)",
+	"description": "i18n(moon_clan:entities.weapons.iron_two_handed_sword.description)",
+	"flavor": "",
+	"portrait": "/moon_clan/entities/weapons/iron_two_handed_sword/iron_two_handed_sword.png",
+	"workshop": "moon_clan:warmaster:workbench",
+	"level_requirement": 3,
+	"ingredients": [
+	    {
+            "uri": "stonehearth:refined:iron_ingot",
+            "count": 3
+        },
+		{
+			"material": "wood resource",
+			"count": 1
+        }
+	],
+	"produces": [
+		{
+			"item": "moon_clan:weapons:iron_two_handed_sword"
+		}
+	]
+}

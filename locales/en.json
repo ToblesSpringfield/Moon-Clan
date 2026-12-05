@@ -565,13 +565,15 @@
 			"bronze_beast_tamer_claw": {
 				"bronze_beast_tamer_claw": {
 					"display_name": "Bronze Beast Tamer Claws",
-					"description": "Bronze claws for the beast tamer."
+					"description": "Bronze claws for the beast tamer.",
+					"flavor": "A bit sharper than bone, but probably less durable"
 				}
 			},
 			"bronze_spear": {
 				"bronze_spear": {
 					"display_name": "Bronze Spear",
-					"description": "Two handed spear made of bronze."
+					"description": "Two handed spear made of bronze.",
+					"flavor": "A slightly bigger step towards better weapons"
 				}
 			},
 			"bronze_sword": {
@@ -583,19 +585,28 @@
 			"iron_beast_tamer_claw": {
 				"iron_beast_tamer_claw": {
 					"display_name": "Iron Beast Tamer Claws",
-					"description": "Iron claws for the beast tamer."
+					"description": "Iron claws for the beast tamer.",
+					"flavor": "They got curved claws, curved claws I tell you"
 				}
 			},
 			"iron_spear": {
 				"iron_spear": {
 					"display_name": "Iron Spear",
-					"description": "Two handed spear made of iron."
+					"description": "Two handed spear made of iron.",
+					"flavor": "The standard spear for any army"
 				}
 			},
 			"iron_sword": {
 				"iron_sword": {
 					"display_name": "Iron Sword",
-					"description": "One handed sword made of iron."
+					"description": "One handed sword made of iron.",
+					"flavor": "The standard blade for any army"
+				}
+			},
+			"iron_two_handed_sword": {
+				"iron_sword": {
+					"display_name": "Iron Two Handed Sword",
+					"description": "Two handed sword made of iron."
 				}
 			},
 			"iron_axe": {
@@ -613,19 +624,28 @@
 			"war_fork": {
 				"war_fork": {
 					"display_name": "War Fork",
-					"description": "Two handed warfork made of iron and steel."
+					"description": "Two handed warfork made of iron and steel.",
+					"flavor": "Goblin war fork for poking things to death"
 				}
 			},
 			"hearth_guard_bardiche": {
 				"hearth_guard_bardiche": {
 					"display_name": "Hearth Guard Bardiche",
-					"description": "A steel bardiche made of steel with an embedded jewel."
+					"description": "A steel bardiche made of steel with an embedded jewel.",
+					"flavor": "The last piece to finish a full hearth guard set"
 				}
 			},
 			"steel_sword": {
 				"steel_sword": {
 					"display_name": "Hearth Guard Sword",
-					"description": "One handed sword made of steel."
+					"description": "One handed sword made of steel.",
+					"flavor": "Getting really fance over here"
+				}
+			},
+			"steel_two_handed_sword": {
+				"iron_sword": {
+					"display_name": "Steel Two Handed Sword",
+					"description": "Two handed sword made of iron."
 				}
 			},
 			"steel_beast_tamer_claw": {

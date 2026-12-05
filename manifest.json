@@ -145,7 +145,9 @@
 		"weapons:iron_mace" : "file(entities/weapons/iron_mace/iron_mace.json)",
 		"weapons:iron_spear" : "file(entities/weapons/iron_spear/iron_spear.json)",
 		"weapons:iron_sword" : "file(entities/weapons/iron_sword/iron_sword.json)",
+		"weapons:iron_two_handed_sword" : "file(entities/weapons/iron_two_handed_sword/iron_two_handed_sword.json)",
 		"weapons:steel_sword" : "file(entities/weapons/steel_sword/steel_sword.json)",
+		"weapons:steel_two_handed_sword" : "file(entities/weapons/steel_two_handed_sword/steel_two_handed_sword.json)",
 		"weapons:steel_beast_tamer_claw" : "file(entities/weapons/steel_beast_tamer_claw/steel_beast_tamer_claw.json)",
 		"weapons:war_fork" : "file(entities/weapons/war_fork/war_fork.json)",
 		"weapons:hearth_guard_bardiche" : "file(entities/weapons/hearth_guard_bardiche/hearth_guard_bardiche.json)"

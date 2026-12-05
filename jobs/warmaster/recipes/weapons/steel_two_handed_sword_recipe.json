@@ -1,0 +1,30 @@
+{
+	"type": "recipe",
+	"effort": 34,
+	"work_units": 3,
+	"recipe_name": "i18n(moon_clan:entities.weapons.steel_two_handed_sword.display_name)",
+	"description": "i18n(moon_clan:entities.weapons.steel_two_handed_sword.description)",
+	"flavor": "",
+	"portrait": "/moon_clan/entities/weapons/steel_two_handed_sword/steel_two_handed_sword.png",
+	"workshop": "moon_clan:warmaster:workbench",
+	"level_requirement": 5,
+	"ingredients": [
+	    {
+			"uri": "swamp_goblins:refined:jewel",
+			"count": 1
+		},
+	    {
+            "uri": "stonehearth:refined:steel_ingot",
+            "count": 3
+        },
+		{
+			"material": "wood resource",
+			"count": 1
+        }
+	],
+	"produces": [
+		{
+			"item": "moon_clan:weapons:steel_two_handed_sword"
+		}
+	]
+}
