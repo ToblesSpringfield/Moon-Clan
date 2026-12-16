@@ -21,10 +21,6 @@
       }
    },
    "entity_data": {
-		"stonehearth:repair_data": {
-			"base_repair_amount": 10,
-			"siege_weapon_repair_amount": 5
-		},
       "stonehearth:combat:weapon_data": {
          "base_damage": 5,
          "reach": 0.75
@@ -46,8 +42,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.warmaster.warmaster_hammer.warmaster_hammer.display_name)",
-         "description": "i18n(moon_clan:entities.warmaster.warmaster_hammer.warmaster_hammer.description)",
+         "display_name": "i18n(moon_clan:entities.warmaster.warmaster_hammer.display_name)",
+         "description": "i18n(moon_clan:entities.warmaster.warmaster_hammer.description)",
          "icon": "file(warmaster_hammer.png)",
          "category": "tools",
          "material_tags": [

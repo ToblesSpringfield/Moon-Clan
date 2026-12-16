@@ -21,8 +21,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.skull_pole_banner.skull_pole_banner.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.skull_pole_banner.skull_pole_banner.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.skull_pole_banner.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.skull_pole_banner.description)",
          "icon": "file(skull_pole_banner.png)",
          "category": "decoration",
          "material_tags": [

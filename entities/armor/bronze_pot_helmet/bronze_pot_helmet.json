@@ -38,8 +38,8 @@
 			}
 		},
 		"stonehearth:catalog": {
-			"display_name": "i18n(moon_clan:entities.armor.bronze_pot_helmet.bronze_pot_helmet.display_name)",
-			"description": "i18n(moon_clan:entities.armor.bronze_pot_helmet.bronze_pot_helmet.description)",
+			"display_name": "i18n(moon_clan:entities.armor.bronze_pot_helmet.display_name)",
+			"description": "i18n(moon_clan:entities.armor.bronze_pot_helmet.description)",
 			"icon": "file(bronze_pot_helmet.png)",
 			"category": "armor",
 			"material_tags": ["firefly_made", "bronze", "helmet", "armor", "heavy_armor", "stockpile_equipment"]

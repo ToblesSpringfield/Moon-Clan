@@ -62,8 +62,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.hearth_guard_bardiche.hearth_guard_bardiche.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.hearth_guard_bardiche.hearth_guard_bardiche.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.hearth_guard_bardiche.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.hearth_guard_bardiche.description)",
          "icon": "file(hearth_guard_bardiche.png)",
          "category": "weapons",
          "material_tags": [

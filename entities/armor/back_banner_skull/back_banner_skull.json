@@ -52,8 +52,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.armor.back_banner_skull.back_banner_skull.display_name)",
-         "description": "i18n(moon_clan:entities.armor.back_banner_skull.back_banner_skull.description)",
+         "display_name": "i18n(moon_clan:entities.armor.back_banner_skull.display_name)",
+         "description": "i18n(moon_clan:entities.armor.back_banner_skull.description)",
          "icon": "file(back_banner_skull.png)",
          "category": "armor",
          "material_tags": [

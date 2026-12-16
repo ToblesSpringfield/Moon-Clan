@@ -65,8 +65,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.steel_beast_tamer_claw.steel_beast_tamer_claw.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.steel_beast_tamer_claw.steel_beast_tamer_claw.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.steel_beast_tamer_claw.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.steel_beast_tamer_claw.description)",
          "icon": "file(steel_beast_tamer_claw.png)",
          "category": "weapons",
          "material_tags": [

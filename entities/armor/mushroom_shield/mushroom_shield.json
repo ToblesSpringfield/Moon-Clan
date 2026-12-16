@@ -52,11 +52,12 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.armor.mushroom_shield.mushroom_shield.display_name)",
-         "description": "i18n(moon_clan:entities.armor.mushroom_shield.mushroom_shield.description)",
+         "display_name": "i18n(moon_clan:entities.armor.mushroom_shield.display_name)",
+         "description": "i18n(moon_clan:entities.armor.mushroom_shield.description)",
          "icon": "file(mushroom_shield.png)",
          "category": "armor",
          "material_tags": [
+         	"firefly_made",
             "plant",
             "armor",
             "light_armor",

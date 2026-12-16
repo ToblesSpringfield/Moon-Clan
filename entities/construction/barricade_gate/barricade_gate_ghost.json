@@ -22,8 +22,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.construction.barricade_gate.barricade_gate.display_name)",
-         "description": "i18n(moon_clan:entities.construction.barricade_gate.barricade_gate.description)",
+         "display_name": "i18n(moon_clan:entities.construction.barricade_gate.display_name)",
+         "description": "i18n(moon_clan:entities.construction.barricade_gate.description)",
          "icon": "file(barricade_gate.png)",
          "category": "door",
          "material_tags": [

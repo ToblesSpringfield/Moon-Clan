@@ -62,8 +62,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.iron_axe.iron_axe.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.iron_axe.iron_axe.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.iron_axe.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.iron_axe.description)",
          "icon": "file(iron_axe.png)",
          "category": "weapons",
          "material_tags": [

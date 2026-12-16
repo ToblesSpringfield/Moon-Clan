@@ -18,8 +18,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.swamp_guard_plaque.swamp_guard_plaque.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.swamp_guard_plaque.swamp_guard_plaque.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.swamp_guard_plaque.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.swamp_guard_plaque.description)",
          "icon": "file(swamp_guard_plaque.png)",
          "category": "decoration",
          "material_tags": [

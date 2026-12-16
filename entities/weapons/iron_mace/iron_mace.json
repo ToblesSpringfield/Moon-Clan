@@ -68,8 +68,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.iron_mace.iron_mace.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.iron_mace.iron_mace.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.iron_mace.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.iron_mace.description)",
          "icon": "file(iron_mace.png)",
          "category": "weapons",
          "material_tags": [

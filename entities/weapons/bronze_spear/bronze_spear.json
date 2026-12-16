@@ -70,8 +70,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.bronze_spear.bronze_spear.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.bronze_spear.bronze_spear.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.bronze_spear.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.bronze_spear.description)",
          "icon": "file(bronze_spear.png)",
          "category": "weapons",
          "material_tags": [

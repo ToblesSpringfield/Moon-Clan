@@ -40,8 +40,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.armor.bronze_armor.bronze_armor.display_name)",
-         "description": "i18n(moon_clan:entities.armor.bronze_armor.bronze_armor.description)",
+         "display_name": "i18n(moon_clan:entities.armor.bronze_armor.display_name)",
+         "description": "i18n(moon_clan:entities.armor.bronze_armor.description)",
          "icon": "file(bronze_armor.png)",
          "category": "armor",
          "material_tags": [

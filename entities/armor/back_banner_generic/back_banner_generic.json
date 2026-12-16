@@ -58,8 +58,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.armor.back_banner_generic.back_banner_generic.display_name)",
-         "description": "i18n(moon_clan:entities.armor.back_banner_generic.back_banner_generic.description)",
+         "display_name": "i18n(moon_clan:entities.armor.back_banner_generic.display_name)",
+         "description": "i18n(moon_clan:entities.armor.back_banner_generic.description)",
          "icon": "file(back_banner_generic.png)",
          "category": "armor",
          "material_tags": [
@@ -68,6 +68,6 @@
             "armor",
             "stockpile_equipment"
          ]
-      }
-   }
+       }
+    }
 }

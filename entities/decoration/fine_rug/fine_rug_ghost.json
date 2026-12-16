@@ -16,8 +16,8 @@
    "entity_data": {
       "stonehearth:floor_decor": {},
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.fine_rug.fine_rug_ghost.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.fine_rug.fine_rug_ghost.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.fine_rug.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.fine_rug.description)",
          "icon": "file(fine_rug.png)"
       }
    }

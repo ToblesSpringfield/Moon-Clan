@@ -69,8 +69,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.bronze_sword.bronze_sword.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.bronze_sword.bronze_sword.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.bronze_sword.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.bronze_sword.description)",
          "icon": "file(bronze_sword.png)",
          "category": "weapons",
          "material_tags": [

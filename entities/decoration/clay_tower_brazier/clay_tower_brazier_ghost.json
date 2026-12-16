@@ -22,8 +22,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.clay_tower_brazier.clay_tower_brazier.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.clay_tower_brazier.clay_tower_brazier.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.clay_tower_brazier.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.clay_tower_brazier.description)",
          "icon": "file(clay_tower_brazier.png)",
          "category": "decoration",
          "material_tags": [

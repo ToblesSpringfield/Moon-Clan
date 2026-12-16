@@ -45,8 +45,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.armor.steel_spirit_walker_helmet.steel_spirit_walker_helmet.display_name)",
-         "description": "i18n(moon_clan:entities.armor.steel_spirit_walker_helmet.steel_spirit_walker_helmet.description)",
+         "display_name": "i18n(moon_clan:entities.armor.steel_spirit_walker_helmet.display_name)",
+         "description": "i18n(moon_clan:entities.armor.steel_spirit_walker_helmet.description)",
          "icon": "file(steel_spirit_walker_helmet.png)",
 		 "category": "armor",
 		 "material_tags": ["firefly_made", "steel", "helmet", "armor", "light_armor", "stockpile_equipment"]

@@ -38,8 +38,8 @@
 			}
 		},
 		"stonehearth:catalog": {
-			"display_name": "i18n(moon_clan:entities.armor.hearth_guard_helmet.hearth_guard_helmet.display_name)",
-			"description": "i18n(moon_clan:entities.armor.hearth_guard_helmet.hearth_guard_helmet.description)",
+			"display_name": "i18n(moon_clan:entities.armor.hearth_guard_helmet.display_name)",
+			"description": "i18n(moon_clan:entities.armor.hearth_guard_helmet.description)",
 			"icon": "file(hearth_guard_helmet.png)",
 			"category": "armor",
 			"material_tags": ["firefly_made", "steel", "helmet", "armor", "heavy_armor", "stockpile_equipment"]

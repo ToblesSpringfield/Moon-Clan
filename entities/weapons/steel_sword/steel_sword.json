@@ -77,8 +77,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.steel_sword.steel_sword.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.steel_sword.steel_sword.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.steel_sword.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.steel_sword.description)",
          "icon": "file(steel_sword.png)",
          "category": "weapons",
          "material_tags": [

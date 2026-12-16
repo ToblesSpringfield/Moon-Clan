@@ -38,8 +38,8 @@
 			}
 		},
 		"stonehearth:catalog": {
-			"display_name": "i18n(moon_clan:entities.armor.horned_full_helmet.horned_full_helmet.display_name)",
-			"description": "i18n(moon_clan:entities.armor.horned_full_helmet.horned_full_helmet.description)",
+			"display_name": "i18n(moon_clan:entities.armor.horned_full_helmet.display_name)",
+			"description": "i18n(moon_clan:entities.armor.horned_full_helmet.description)",
 			"icon": "file(horned_full_helmet.png)",
 			"category": "armor",
 			"material_tags": [

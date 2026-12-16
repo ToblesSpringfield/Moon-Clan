@@ -54,8 +54,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.construction.wooden_portcullis.wooden_portcullis.display_name)",
-         "description": "i18n(moon_clan:entities.construction.wooden_portcullis.wooden_portcullis.description)",
+         "display_name": "i18n(moon_clan:entities.construction.wooden_portcullis.display_name)",
+         "description": "i18n(moon_clan:entities.construction.wooden_portcullis.description)",
          "icon": "file(wooden_portcullis.png)",
          "category": "door",
          "material_tags": [

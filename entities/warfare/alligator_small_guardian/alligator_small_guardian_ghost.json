@@ -27,8 +27,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.warfare.alligator_small_guardian.alligator_small_guardian.display_name)",
-         "description": "i18n(moon_clan:entities.warfare.alligator_small_guardian.alligator_small_guardian.description)",
+         "display_name": "i18n(moon_clan:entities.warfare.alligator_small_guardian.display_name)",
+         "description": "i18n(moon_clan:entities.warfare.alligator_small_guardian.description)",
          "icon": "file(alligator_small_guardian.png)",
          "category": "defense",
          "material_tags": [

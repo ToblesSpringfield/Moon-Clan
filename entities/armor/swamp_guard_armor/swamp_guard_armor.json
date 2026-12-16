@@ -38,8 +38,8 @@
 			}
 		},
 		"stonehearth:catalog": {
-			"display_name": "i18n(moon_clan:entities.armor.swamp_guard_armor.swamp_guard_armor.display_name)",
-			"description": "i18n(moon_clan:entities.armor.swamp_guard_armor.swamp_guard_armor.description)",
+			"display_name": "i18n(moon_clan:entities.armor.swamp_guard_armor.display_name)",
+			"description": "i18n(moon_clan:entities.armor.swamp_guard_armor.description)",
 			"icon": "file(swamp_guard_armor.png)",
 			"category": "armor",
 			"material_tags": ["firefly_made", "iron", "armor", "heavy_armor", "stockpile_equipment"]

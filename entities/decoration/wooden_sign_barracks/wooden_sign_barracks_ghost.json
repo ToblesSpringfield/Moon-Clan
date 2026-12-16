@@ -14,8 +14,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.wooden_sign_barracks.wooden_sign_barracks.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.wooden_sign_barracks.wooden_sign_barracks.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.wooden_sign_barracks.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.wooden_sign_barracks.description)",
          "icon": "file(wooden_sign_barracks.png)"
       }
    }

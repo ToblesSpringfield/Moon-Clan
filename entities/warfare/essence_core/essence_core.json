@@ -23,8 +23,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.warfare.essence_core.essence_core.display_name)",
-         "description": "i18n(moon_clan:entities.warfare.essence_core.essence_core.description)",
+         "display_name": "i18n(moon_clan:entities.warfare.essence_core.display_name)",
+         "description": "i18n(moon_clan:entities.warfare.essence_core.description)",
          "category": "resources",
          "material_tags": [
             "stockpile_refined_ore",

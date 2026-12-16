@@ -40,8 +40,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.armor.hearth_guard_armor.hearth_guard_armor.display_name)",
-         "description": "i18n(moon_clan:entities.armor.hearth_guard_armor.hearth_guard_armor.description)",
+         "display_name": "i18n(moon_clan:entities.armor.hearth_guard_armor.display_name)",
+         "description": "i18n(moon_clan:entities.armor.hearth_guard_armor.description)",
          "icon": "file(hearth_guard_armor.png)",
          "category": "armor",
          "material_tags": [

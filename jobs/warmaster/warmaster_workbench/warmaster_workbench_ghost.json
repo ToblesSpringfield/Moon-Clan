@@ -23,9 +23,9 @@
    "entity_data": {
       "stonehearth:hide_child_entities_from_pathfinder": true,
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.warmaster.warmaster_workbench.warmaster_workbench.display_name)",
-         "description": "i18n(moon_clan:entities.warmaster.warmaster_workbench.warmaster_workbench.description)",
-         "flavor": "i18n(moon_clan:entities.warmaster.warmaster_workbench.warmaster_workbench.flavor)",
+         "display_name": "i18n(moon_clan:entities.warmaster.warmaster_workbench.display_name)",
+         "description": "i18n(moon_clan:entities.warmaster.warmaster_workbench.description)",
+         "flavor": "i18n(moon_clan:entities.warmaster.warmaster_workbench.flavor)",
          "icon": "file(warmaster_workbench.png)",
          "category": "workshops",
          "material_tags": [

@@ -20,8 +20,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.upgrades.essence_knowledge_tome.essence_knowledge_tome.display_name)",
-         "description": "i18n(moon_clan:entities.upgrades.essence_knowledge_tome.essence_knowledge_tome.description)",
+         "display_name": "i18n(moon_clan:entities.upgrades.essence_knowledge_tome.display_name)",
+         "description": "i18n(moon_clan:entities.upgrades.essence_knowledge_tome.description)",
          "icon": "file(essence_knowledge_tome.png)"
       }
    }

@@ -16,8 +16,8 @@
    "entity_data": {
       "stonehearth:floor_decor": {},
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.canopy.canopy.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.canopy.canopy.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.canopy.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.canopy.description)",
          "icon": "file(canopy.png)",
       }
    }

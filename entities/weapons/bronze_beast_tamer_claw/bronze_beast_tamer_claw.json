@@ -23,7 +23,7 @@
          "roles": [
             "goblin_beast_tamer_job"
          ],
-         "required_job_level": 2,
+         "required_job_level": 1,
          "equip_effect": "stonehearth:effects:weapon_level_up"
       }
    },
@@ -59,8 +59,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.bronze_beast_tamer_claw.bronze_beast_tamer_claw.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.bronze_beast_tamer_claw.bronze_beast_tamer_claw.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.bronze_beast_tamer_claw.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.bronze_beast_tamer_claw.description)",
          "icon": "file(bronze_beast_tamer_claw.png)",
          "category": "weapons",
          "material_tags": [

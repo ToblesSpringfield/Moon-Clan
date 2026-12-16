@@ -1,7 +1,8 @@
 {
    "type": "entity",
    "mixins": [
-      "file(warmaster_crucible_ghost.json)"
+      "file(warmaster_crucible_ghost.json)",
+      "stonehearth_ace:mixins:workbench:blacksmith_crucible"
    ],
    "components": {
       "destination": {
@@ -25,7 +26,8 @@
          ]
       },
       "stonehearth:workshop": {
-         "job_alias": "stonehearth:jobs:warmaster"
+         "job_alias": "stonehearth:jobs:warmaster",
+         "workshop_effect": "/stonehearth_ace/data/rigs/jobs/blacksmith/blacksmith_crucible/effects/work.json"
       },
       "stonehearth:entity_forms": {
          "ghost_form": "file(warmaster_crucible_ghost.json)",

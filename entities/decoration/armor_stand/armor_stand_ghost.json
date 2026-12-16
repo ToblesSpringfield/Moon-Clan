@@ -18,8 +18,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.armor_stand.armor_stand.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.armor_stand.armor_stand.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.armor_stand.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.armor_stand.description)",
          "icon": "file(armor_stand.png)",
          "category": "decoration",
          "material_tags": [

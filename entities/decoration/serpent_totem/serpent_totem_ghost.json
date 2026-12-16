@@ -22,8 +22,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.serpent_totem.serpent_totem.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.serpent_totem.serpent_totem.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.serpent_totem.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.serpent_totem.description)",
          "icon": "file(serpent_totem.png)",
          "category": "decoration",
          "material_tags": [

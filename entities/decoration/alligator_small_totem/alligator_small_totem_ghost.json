@@ -22,8 +22,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.alligator_small_totem.alligator_small_totem.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.alligator_small_totem.alligator_small_totem.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.alligator_small_totem.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.alligator_small_totem.description)",
          "icon": "file(alligator_small_totem.png)",
          "category": "decoration",
          "material_tags": [

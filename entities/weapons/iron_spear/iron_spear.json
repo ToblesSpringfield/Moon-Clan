@@ -70,8 +70,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.iron_spear.iron_spear.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.iron_spear.iron_spear.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.iron_spear.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.iron_spear.description)",
          "icon": "file(iron_spear.png)",
          "category": "weapons",
          "material_tags": [

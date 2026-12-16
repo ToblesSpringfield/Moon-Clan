@@ -16,8 +16,8 @@
    "entity_data": {
       "stonehearth:floor_decor": {},
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.exquisite_rug.exquisite_rug.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.exquisite_rug.exquisite_rug.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.exquisite_rug.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.exquisite_rug.description)",
          "icon": "file(exquisite_rug.png)",
       }
    }

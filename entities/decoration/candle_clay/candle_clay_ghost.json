@@ -15,8 +15,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.candle_clay.candle_clay.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.candle_clay.candle_clay.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.candle_clay.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.candle_clay.description)",
          "icon": "file(candle_clay.png)",
          "category": "decoration",
          "material_tags": [

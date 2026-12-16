@@ -71,8 +71,8 @@
          }
       },
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.weapons.war_fork.war_fork.display_name)",
-         "description": "i18n(moon_clan:entities.weapons.war_fork.war_fork.description)",
+         "display_name": "i18n(moon_clan:entities.weapons.war_fork.display_name)",
+         "description": "i18n(moon_clan:entities.weapons.war_fork.description)",
          "icon": "file(war_fork.png)",
          "category": "weapons",
          "material_tags": [

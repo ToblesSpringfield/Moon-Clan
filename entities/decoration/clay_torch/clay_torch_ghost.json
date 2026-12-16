@@ -19,8 +19,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.decoration.clay_torch.clay_torch.display_name)",
-         "description": "i18n(moon_clan:entities.decoration.clay_torch.clay_torch.description)",
+         "display_name": "i18n(moon_clan:entities.decoration.clay_torch.display_name)",
+         "description": "i18n(moon_clan:entities.decoration.clay_torch.description)",
          "icon": "file(clay_torch.png)",
          "category": "decoration",
          "material_tags": [

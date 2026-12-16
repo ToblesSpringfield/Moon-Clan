@@ -15,8 +15,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.armor.driftwood_shield.driftwood_shield.display_name)",
-         "description": "i18n(moon_clan:entities.armor.driftwood_shield.driftwood_shield.description)",
+         "display_name": "i18n(moon_clan:entities.armor.driftwood_shield.display_name)",
+         "description": "i18n(moon_clan:entities.armor.driftwood_shield.description)",
          "icon": "file(driftwood_shield.png)",
          "is_item": true,
          "category": "armor"
