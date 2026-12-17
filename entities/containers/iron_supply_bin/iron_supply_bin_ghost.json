@@ -19,8 +19,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.containers.iron_supply_bin.iron_supply_bin_ghost.display_name)",
-         "description": "i18n(moon_clan:entities.containers.iron_supply_bin.iron_supply_bin_ghost.description)",
+         "display_name": "i18n(moon_clan:entities.containers.iron_supply_bin.display_name)",
+         "description": "i18n(moon_clan:entities.containers.iron_supply_bin.description)",
          "icon": "file(iron_supply_bin.png)",
          "category": "storage",
          "material_tags": ["iron", "containers", "crafted", "furniture", "stockpile_furniture"]

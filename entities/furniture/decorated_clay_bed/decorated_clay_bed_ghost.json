@@ -24,8 +24,8 @@
 	},
 	"entity_data": {
 		"stonehearth:catalog": {
-			"display_name": "i18n(moon_clan:entities.decoration.decorated_clay_bed.decorated_clay_bed_ghost.display_name)",
-			"description": "i18n(moon_clan:entities.decoration.decorated_clay_bed.decorated_clay_bed_ghost.description)",
+			"display_name": "i18n(moon_clan:entities.furniture.decorated_clay_bed.display_name)",
+			"description": "i18n(moon_clan:entities.furniture.decorated_clay_bed.description)",
 			"icon": "file(decorated_clay_bed.png)",
 			"category": "furniture",
 			"material_tags": ["firefly_made", "clay", "furniture", "crafted", "stockpile_furniture"]

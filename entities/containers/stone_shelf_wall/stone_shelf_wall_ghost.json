@@ -22,8 +22,8 @@
 	},
 	"entity_data": {
 		"stonehearth:catalog": {
-			"display_name": "i18n(moon_clan:entities.containers.stone_shelf_wall.stone_shelf_wall_ghost.display_name)",
-			"description": "i18n(moon_clan:entities.containers.stone.shelf_wall.stone.shelf_wall_ghost.description)",
+			"display_name": "i18n(moon_clan:entities.containers.stone_shelf_wall.display_name)",
+			"description": "i18n(moon_clan:entities.containers.stone.shelf_wall.description)",
 			"icon": "file(stone_shelf_wall.png)",
 			"category": "storage",
 			"material_tags": ["firefly_made", "stone", "containers", "crafted", "furniture", "stockpile_furniture"]

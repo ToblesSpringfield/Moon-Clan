@@ -148,42 +148,23 @@
             },
             "clay_shelf_wall": {
                 "display_name": "Decorated Clay Shelf",
-                "description": "Stores up to 12 items.",
-                "clay_shelf_wall_ghost": {
-                    "display_name": "Decorated Clay Shelf"
-                }
+                "description": "Stores up to 12 items."
             },
             "clay_supply_basin": {
                 "display_name": "Decorated Clay Supply Basin",
-                "description": "Stores up to 12 items.",
-                "clay_supply_basin_ghost": {
-                    "display_name": "Decorated Clay Supply Basin",
-                    "description": "Holds up to 12 items."
-                }
+                "description": "Stores up to 12 items."
             },
             "iron_corner": {
                 "display_name": "Iron Corner Shelf",
-                "description": "Stores up to 12 items.",
-                "iron_corner_ghost": {
-                    "display_name": "Iron Corner Shelf",
-                    "description": "Stores up to 12 items."
-                }
+                "description": "Stores up to 12 items."
             },
             "iron_supply_bin": {
                 "display_name": "Iron Supply Bin",
-                "description": "Stores up to 12 items.",
-                "iron_supply_bin_ghost": {
-                    "display_name": "Iron Supply Bin",
-                    "description": "Stores up to 12 items."
-                }
+                "description": "Stores up to 12 items."
             },
             "iron_table": {
                 "display_name": "Iron Table",
-                "description": "Stores up to 12 items.",
-                "iron_table_ghost": {
-                    "display_name": "Iron Table",
-                    "description": "Stores up to 12 items."
-                }
+                "description": "Stores up to 12 items."
             },
             "stone_shelf_ground": {
                 "display_name": "Stone Ground Shelf",
@@ -191,64 +172,15 @@
             },
             "stone_shelf_wall": {
                 "display_name": "Stone Shelf",
-                "description": "Stores up to 12 items.",
-                "stone_shelf_wall_ghost": {
-                    "display_name": "Stone Shelf"
-                }
+                "description": "Stores up to 12 items."
             },
             "stone_supply_basin": {
                 "display_name": "Stone Supply Basin",
-                "description": "Stores up to 12 items.",
-                "stone_supply_basin_ghost": {
-                    "display_name": "Stone Supply Basin",
-                    "description": "Stores up to 12 items."
-                }
+                "description": "Stores up to 12 items."
             },
             "war_vault": {
                 "display_name": "War Vault",
-                "description": "A high level chest to store 86 items.",
-                "war_vault_ghost": {
-                    "display_name": "War Vault",
-                    "description": "Stores up to 86 items."
-                }
-            },
-            "clay": {
-                "shelf_ground": {
-                    "clay_shelf_ground_ghost": {
-                        "display_name": "Decorated Clay Ground Shelf"
-                    },
-                    "clay": {
-                        "shelf_ground_ghost": {
-                            "description": "Stores up to 12 items."
-                        }
-                    }
-                },
-                "shelf_wall": {
-                    "clay": {
-                        "shelf_wall_ghost": {
-                            "description": "Stores up to 12 items."
-                        }
-                    }
-                }
-            },
-            "stone": {
-                "shelf_ground": {
-                    "stone_shelf_ground_ghost": {
-                        "display_name": "Stone Ground Shelf"
-                    },
-                    "stone": {
-                        "shelf_ground_ghost": {
-                            "description": "Stores up to 12 items."
-                        }
-                    }
-                },
-                "shelf_wall": {
-                    "stone": {
-                        "shelf_wall_ghost": {
-                            "description": "Stores up to 12 items."
-                        }
-                    }
-                }
+                "description": "A high level chest to store 86 items."
             },
             "armor_stand": {
                 "display_name": "Armor Stand",
@@ -263,55 +195,11 @@
                 "description": "Wooden sign for the barracks."
             }
         },
-        "stone_sign_warmaster": {
-            "display_name": "Stone Warmaster Sign",
-            "description": "Stone sign for the Warmaster."
-        },
         "decoration": {
             "armor_stand": {
                 "display_name": "Armor Stand",
                 "description": "To be used in crafting recipes to display armor.",
-                "flavor": "Neat skulls to show how badass we are",
-                "armor_stand": {
-                    "display_name": "Armor Stand",
-                    "description": "Used in crafting, but can also be places as a statue."
-                }
-            },
-            "decorated_clay_bed": {
-                "decorated_clay_bed_ghost": {
-                    "display_name": "Decorated Clay Bed",
-                    "description": "A comfy clay bed."
-                }
-            },
-            "clay_bench": {
-                "clay_bench_ghost": {
-                    "display_name": "Decorated Clay Bench",
-                    "description": "A well sculpted clay bench."
-                }
-            },
-            "clay_chair": {
-                "clay_chair_ghost": {
-                    "display_name": "Decorated Clay Chair",
-                    "description": "A nice clay chair to sit on."
-                }
-            },
-            "clay_table": {
-                "clay_table_ghost": {
-                    "display_name": "Decorated Clay Table",
-                    "description": "A patterned clay table."
-                }
-            },
-            "clay_throne": {
-                "clay_throne_ghost": {
-                    "display_name": "Decorated Clay Throne",
-                    "description": "A clay throne to show prosperity."
-                }
-            },
-            "comfy_clay_chair": {
-                "comfy_clay_chair_ghost": {
-                    "display_name": "Comfy Clay Chair",
-                    "description": "A comfy clay chair to sit on."
-                }
+                "flavor": ""
             },
             "skull_pole_banner": {
                 "display_name": "Skull Pole Banner",
@@ -529,10 +417,8 @@
                 "flavor": "Getting really fance over here"
             },
             "steel_two_handed_sword": {
-                "iron_sword": {
                     "display_name": "Steel Two Handed Sword",
                     "description": "Two handed sword made of iron."
-                }
             },
             "steel_beast_tamer_claw": {
                 "display_name": "Steel Beast Tamer Claws",

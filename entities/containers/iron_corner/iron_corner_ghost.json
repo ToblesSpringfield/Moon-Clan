@@ -22,8 +22,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.containers.iron_corner.iron_corner_ghost.display_name)",
-         "description": "i18n(moon_clan:entities.containers.iron_corner.iron_corner_ghost.description)",
+         "display_name": "i18n(moon_clan:entities.containers.iron_corner.display_name)",
+         "description": "i18n(moon_clan:entities.containers.iron_corner.description)",
          "icon": "file(iron_corner.png)",
          "category": "storage",
          "material_tags": [

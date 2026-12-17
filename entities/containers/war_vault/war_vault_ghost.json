@@ -23,8 +23,8 @@
    },
    "entity_data": {
       "stonehearth:catalog": {
-         "display_name": "i18n(moon_clan:entities.containers.war_vault.war_vault_ghost.display_name)",
-         "description": "i18n(moon_clan:entities.containers.war_vault.war_vault_ghost.description)",
+         "display_name": "i18n(moon_clan:entities.containers.war_vault.display_name)",
+         "description": "i18n(moon_clan:entities.containers.war_vault.description)",
          "icon": "file(war_vault.png)",
          "category": "storage",
          "material_tags": ["metal", "furniture", "crafted", "crate", "stockpile_furniture"]
