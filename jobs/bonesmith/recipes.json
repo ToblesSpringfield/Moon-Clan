@@ -33,6 +33,15 @@
 				"fine_rug": {
 					"recipe": "file(decoration/fine_rug_recipe.json)"
 				},
+				"fine_rug_l_turn": {
+					"recipe": "file(decoration/fine_rug_l_turn_recipe.json)"
+				},
+				"fine_rug_t_turn": {
+					"recipe": "file(decoration/fine_rug_t_turn_recipe.json)"
+				},
+				"fine_rug_x_turn": {
+					"recipe": "file(decoration/fine_rug_x_turn_recipe.json)"
+				}
 			}
 		},
 		"goblin_construction": {
