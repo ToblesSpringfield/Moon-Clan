@@ -6,7 +6,7 @@
    "quote": "i18n(moon_clan:data.population.moon_clan.quote)",
    "description": "i18n(moon_clan:data.population.moon_clan.long_description)",
    "post_selection_description": "i18n(moon_clan:data.population.moon_clan.post_selection_description)",
-   "image": "/swamp_goblins/data/images/firefly_400x300.png",
+   "image": "/moon_clan/data/images/moon_clan_400x300.png",
    "story_board_image": "/swamp_goblins/data/images/story_board_image.png",
    "loadouts": "/moon_clan/data/loadouts/loadouts.json",
    "starting_talisman": "swamp_goblins:shaman:talisman",
